@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@nestjs/terminus": "^12.2.0"
+  }
+}
