@@ -1,4 +1,4 @@
-# nestjs-prometheus-monitoring
+# Nestjs-prometheus-monitoring
 
 NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node Exporter, Blackbox Exporter, Terminus health checks, and Pino structured logging.
 
