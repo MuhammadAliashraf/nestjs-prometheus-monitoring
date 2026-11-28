@@ -52,3 +52,18 @@ NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node E
    ```bash
    npx autocannon -c 50 -d 20 http://localhost:3000/users
    ```
+
+## Screenshots
+
+### Prometheus
+![Prometheus](screenshots/Prometheus.png)
+
+### Core Metrics & Exporters
+![Core Metrics & Exporters](screenshots/Core%20Metrics%20%26%20Exporters.png)
+
+### Centralized & Live Logs
+![Centralized & Live Logs](screenshots/Centralized%20%26%20Live%20Logs.png)
+
+### Grafana Node Exporter Full Dashboard
+![Node Exporter Full Dashboard](screenshots/screencapture-localhost-3001-d-rYdddlPWk-node-exporter-full-2026-11-29-03_53_44.png)
+
