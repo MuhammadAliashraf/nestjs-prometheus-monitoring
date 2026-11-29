@@ -67,3 +67,6 @@ NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node E
 ### Grafana Node Exporter Full Dashboard
 ![Node Exporter Full Dashboard](screenshots/screencapture-localhost-3001-d-rYdddlPWk-node-exporter-full-2026-11-29-03_53_44.png)
 
+### Loki Live Logs
+![Loki Live Logs](screenshots/Loki.png)
+
