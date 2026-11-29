@@ -1,6 +1,6 @@
 # Monitoring & Observability Roadmap
 
-> **Current Stage:** Phase 1 & Phase 3 (Metrics) Complete — Next: **Phase 2 (Centralized & Live Logs)**
+> **Current Stage:** Phase 1, Phase 2 (App Logs) & Phase 3 Complete — Next: **Dashboard Log Filters / Exception Filter** or **Phase 4 (Alerts & Notifications)**
 
 ---
 
@@ -17,12 +17,12 @@
 ---
 
 ## Phase 2: Centralized & Live Logs
-- [ ] Configure structured JSON logging in NestJS (`nestjs-pino` or `winston`)
-- [ ] Mask/exclude sensitive information (passwords, tokens, PII) from logs
-- [ ] Deploy **Grafana Loki** + **Grafana Alloy** (or Promtail) in Docker Compose
-- [ ] Collect server, system, service, and application logs centrally
-- [ ] Enable live log viewing in Grafana (`Explore → Loki` Live Tail)
-- [ ] Enable log filtering & searching by `server`, `application`, `service`, `severity`, and `time`
+- [x] Configure structured JSON logging in NestJS (`pino`)
+- [x] Mask/exclude sensitive information (passwords, tokens, PII) from logs
+- [x] Deploy **Grafana Loki** + **Grafana Alloy** (or Promtail) in Docker Compose
+- [ ] Collect server, system, service, and application logs centrally *(App logs done; Linux system/service logs on test server)*
+- [x] Enable live log viewing in Grafana (`Explore → Loki` Live Tail & Dashboard)
+- [ ] Enable log filtering & searching by `server`, `application`, `service`, `severity`, and `time` *(Dashboard filter variables pending)*
 
 ---
 
@@ -32,8 +32,8 @@
 - [x] Server uptime and health panels
 - [x] Application and service availability panels (Blackbox `/health` probe)
 - [ ] Database health and metrics panels
-- [ ] Application errors, warnings, and exceptions panels (HTTP error count done; log-based exceptions pending Phase 2)
-- [ ] Embedded system & service live logs panel in centralized dashboard
+- [ ] Application errors, warnings, and exceptions panels (HTTP error count done; unhandled exceptions filter pending)
+- [x] Embedded system & service live logs panel in centralized dashboard
 
 ---
 

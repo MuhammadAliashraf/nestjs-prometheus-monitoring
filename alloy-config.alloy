@@ -1,0 +1,36 @@
+local.file_match "nest_logs" {
+  path_targets = [{"__path__" = "/var/log/nest-app/*.log"}]
+}
+
+loki.source.file "nest_logs" {
+  targets    = local.file_match.nest_logs.targets
+  forward_to = [loki.process.parse_json.receiver]
+}
+
+loki.process "parse_json" {
+  stage.json {
+    expressions = {
+      level      = "level",
+      service    = "service",
+      server     = "server",
+      method     = "method",
+      statusCode = "statusCode",
+    }
+  }
+
+  stage.labels {
+    values = {
+      level   = "",
+      service = "",
+      server  = "",
+    }
+  }
+
+  forward_to = [loki.write.local_loki.receiver]
+}
+
+loki.write "local_loki" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
