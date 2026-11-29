@@ -22,7 +22,7 @@
 - [x] Deploy **Grafana Loki** + **Grafana Alloy** (or Promtail) in Docker Compose
 - [ ] Collect server, system, service, and application logs centrally *(App logs done; Linux system/service logs on test server)*
 - [x] Enable live log viewing in Grafana (`Explore → Loki` Live Tail & Dashboard)
-- [ ] Enable log filtering & searching by `server`, `application`, `service`, `severity`, and `time` *(Dashboard filter variables pending)*
+- [x] Enable log filtering & searching by `server`, `application`, `service`, `severity`, and `time`
 
 ---
 
