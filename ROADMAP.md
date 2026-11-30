@@ -1,6 +1,6 @@
 # Monitoring & Observability Roadmap
 
-> **Current Stage:** Phase 1, Phase 2 (App Logs) & Phase 3 Complete — Next: **Dashboard Log Filters / Exception Filter** or **Phase 4 (Alerts & Notifications)**
+> **Current Stage:** Phase 1–4 Complete (pending DB & Test Server) — Next: **Phase 5 (Security & Reliability)**
 
 ---
 
@@ -32,23 +32,23 @@
 - [x] Server uptime and health panels
 - [x] Application and service availability panels (Blackbox `/health` probe)
 - [ ] Database health and metrics panels
-- [ ] Application errors, warnings, and exceptions panels (HTTP error count done; unhandled exceptions filter pending)
+- [x] Application errors, warnings, and exceptions panels (HTTP errors + Global Exception Filter + Loki `error` logs)
 - [x] Embedded system & service live logs panel in centralized dashboard
 
 ---
 
 ## Phase 4: Alerts & Notifications
-- [ ] Configure notification channels (Slack / Email / Discord / Teams)
-- [ ] Configure alert severity (`Critical`, `Warning`), thresholds, and recovery notifications
-- [ ] Alert: Server downtime
-- [ ] Alert: High CPU or memory utilization
-- [ ] Alert: Critical disk usage
-- [ ] Alert: Application downtime
-- [ ] Alert: Service failures
-- [ ] Alert: Application error spikes
+- [x] Configure notification channels (Slack / Email / Discord / Teams)
+- [x] Configure alert severity (`Critical`, `Warning`), thresholds, and recovery notifications
+- [x] Alert: Server downtime
+- [x] Alert: High CPU or memory utilization
+- [x] Alert: Critical disk usage
+- [x] Alert: Application downtime
+- [x] Alert: Service failures
+- [x] Alert: Application error spikes
 - [ ] Alert: Database issues (where supported)
-- [ ] Alert: SSL certificate expiration
-- [ ] Alert: Relevant security events
+- [x] Alert: SSL certificate expiration
+- [x] Alert: Relevant security events
 
 ---
 

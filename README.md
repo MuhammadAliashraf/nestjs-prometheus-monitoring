@@ -70,6 +70,15 @@ NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node E
 ### Dashboard Filters & Live Logs
 ![Dashboard Filters](screenshots/DashBoard%20Filters.png)
 
+### Alerts & Notifications
+![Alerts](screenshots/Alerts.png)
+
+### Application Status Alert
+![Application Status](screenshots/Application%20Status.png)
+
+### Application Error Spike Alert
+![Application Error Spike](screenshots/Application%20Error%20Spike.png)
+
 ### Grafana Node Exporter Full Dashboard
 ![Node Exporter Full Dashboard](screenshots/screencapture-localhost-3001-d-rYdddlPWk-node-exporter-full-2026-11-29-03_53_44.png)
 
