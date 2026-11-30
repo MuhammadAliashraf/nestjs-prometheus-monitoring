@@ -18,4 +18,10 @@ export class AppController {
     ];
     return JSON.stringify(dummyUsers);
   }
+
+  @Get('test-error')
+  getError(): string {
+    // Simulate an error for testing purposes
+    throw new Error('Server Crash');
+  }
 }
