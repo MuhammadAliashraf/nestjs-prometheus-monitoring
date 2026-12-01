@@ -25,6 +25,7 @@
     "@nestjs/platform-express": "^11.0.1",
     "@prometheus-io/client": "^0.16.1",
     "@willsoto/nestjs-prometheus": "^7.0.0",
+    "mysql2": "^3.26.0",
     "pino": "^10.4.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1"

@@ -1,6 +1,6 @@
 # Monitoring & Observability Roadmap
 
-> **Current Stage:** Phase 1–4 Complete (pending DB & Test Server) — Next: **Phase 5 (Security & Reliability)**
+> **Current Stage:** Phase 1–4 Complete (including MySQL) — Next: **Phase 5 (Security Hardening) & Phase 6 (Test Server Deployment)**
 
 ---
 
@@ -12,7 +12,7 @@
 - [x] Add `node_exporter` (CPU, RAM, disk, network utilization, server uptime)
 - [x] Add `blackbox_exporter` (application/service availability & SSL certificate expiration)
 - [x] Add NestJS `/health` endpoint (`@nestjs/terminus` for App + DB health)
-- [ ] Add Database exporter (`postgres_exporter` / `redis_exporter` / `mongodb_exporter` / `mysqld_exporter`, where supported)
+- [x] Add Database exporter (`postgres_exporter` / `redis_exporter` / `mongodb_exporter` / `mysqld_exporter`, where supported)
 
 ---
 
@@ -31,7 +31,7 @@
 - [x] CPU, RAM, disk, and network utilization panels (Node Exporter + Main Monitoring Dashboard)
 - [x] Server uptime and health panels
 - [x] Application and service availability panels (Blackbox `/health` probe)
-- [ ] Database health and metrics panels
+- [x] Database health and metrics panels
 - [x] Application errors, warnings, and exceptions panels (HTTP errors + Global Exception Filter + Loki `error` logs)
 - [x] Embedded system & service live logs panel in centralized dashboard
 
@@ -46,7 +46,7 @@
 - [x] Alert: Application downtime
 - [x] Alert: Service failures
 - [x] Alert: Application error spikes
-- [ ] Alert: Database issues (where supported)
+- [x] Alert: Database issues (where supported)
 - [x] Alert: SSL certificate expiration
 - [x] Alert: Relevant security events
 
@@ -55,8 +55,8 @@
 ## Phase 5: Security & Reliability
 - [ ] Secure Grafana dashboard with strong authentication & role-based access control (RBAC)
 - [ ] Restrict public exposure of monitoring endpoints (`/metrics`, Prometheus `:9090`, exporters) via firewall / reverse proxy / auth
-- [ ] Configure auto-restart after server reboot (`restart: unless-stopped` in Docker Compose)
-- [ ] Set container resource limits (`cpus`, `memory`) so monitoring does not impact server performance
+- [x] Configure auto-restart after server reboot (`restart: unless-stopped` in Docker Compose)
+- [x] Set container resource limits (`cpus`, `memory`) so monitoring does not impact server performance
 - [ ] Audit logs to ensure no sensitive data is collected or exposed
 
 ---

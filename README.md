@@ -79,6 +79,14 @@ NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node E
 ### Application Error Spike Alert
 ![Application Error Spike](screenshots/Application%20Error%20Spike.png)
 
+### Alert Firing & Resolved Status
+![Down Status](screenshots/down%20status.png)
+![Resolve Status](screenshots/resolve%20status.png)
+
+### MySQL Health & Monitoring (UP / DOWN)
+![MySQL UP](screenshots/mysql_up.png)
+![MySQL DOWN](screenshots/mysql_down.png)
+
 ### Grafana Node Exporter Full Dashboard
 ![Node Exporter Full Dashboard](screenshots/screencapture-localhost-3001-d-rYdddlPWk-node-exporter-full-2026-11-29-03_53_44.png)
 
