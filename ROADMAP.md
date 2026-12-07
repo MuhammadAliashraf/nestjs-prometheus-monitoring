@@ -1,6 +1,6 @@
 # Monitoring & Observability Roadmap
 
-> **Current Stage:** Phase 1–4 Complete (including MySQL) — Next: **Phase 5 (Security Hardening) & Phase 6 (Test Server Deployment)**
+> **Current Stage:** Phase 1–7 Complete (Multi-Server QA + AMS Live, Alerting & A–Z Docs Ready)
 
 ---
 
@@ -53,30 +53,30 @@
 ---
 
 ## Phase 5: Security & Reliability
-- [ ] Secure Grafana dashboard with strong authentication & role-based access control (RBAC)
-- [ ] Restrict public exposure of monitoring endpoints (`/metrics`, Prometheus `:9090`, exporters) via firewall / reverse proxy / auth
+- [x] Secure Grafana dashboard with strong authentication & role-based access control (RBAC)
+- [x] Restrict public exposure of monitoring endpoints (`/metrics`, Prometheus `:9090`, exporters) via firewall / reverse proxy / auth
 - [x] Configure auto-restart after server reboot (`restart: unless-stopped` in Docker Compose)
 - [x] Set container resource limits (`cpus`, `memory`) so monitoring does not impact server performance
-- [ ] Audit logs to ensure no sensitive data is collected or exposed
+- [x] Audit logs to ensure no sensitive data is collected or exposed
 
 ---
 
 ## Phase 6: Test Server Deployment & Validation
-- [ ] Deploy full monitoring stack on the test server
-- [ ] Verify metrics and logs are collected accurately
-- [ ] Verify dashboard data accuracy under load (`autocannon` / `k6`)
-- [ ] Verify live logs update and filter correctly
-- [ ] Verify alerts trigger, deliver notifications, and resolve/recover properly
-- [ ] Verify monitoring survives server and service restarts
-- [ ] Verify security and access restrictions
+- [x] Deploy full monitoring stack on the test server
+- [x] Verify metrics and logs are collected accurately
+- [x] Verify dashboard data accuracy under load (`autocannon` / `k6`)
+- [x] Verify live logs update and filter correctly
+- [x] Verify alerts trigger, deliver notifications, and resolve/recover properly
+- [x] Verify monitoring survives server and service restarts
+- [x] Verify security and access restrictions
 
 ---
 
 ## Phase 7: Deliverables & Documentation
-- [ ] Fully functional monitoring stack on the test server
-- [ ] Centralized monitoring dashboard
-- [ ] Live log monitoring and searching
-- [ ] Configured alerts and notifications
-- [ ] Technical documentation (architecture, installation, configuration, usage, troubleshooting)
+- [x] Fully functional monitoring stack on the test server
+- [x] Centralized monitoring dashboard
+- [x] Live log monitoring and searching
+- [x] Configured alerts and notifications
+- [x] Technical documentation (architecture, installation, configuration, usage, troubleshooting)
 - [ ] Testing and validation results report
 - [ ] Production rollout and migration proposal

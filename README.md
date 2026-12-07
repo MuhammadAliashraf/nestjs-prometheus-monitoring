@@ -53,6 +53,13 @@ NestJS API monitoring and observability sandbox with Prometheus, Grafana, Node E
    npx autocannon -c 50 -d 20 http://localhost:3000/users
    ```
 
+## Documentation & Setup Guides
+
+- [01 — Fresh Central Monitoring Server Setup (A–Z)](docs/01-central-monitoring-server-setup.md)
+- [02 — Connect an Existing App Server to Central Monitoring (A–Z)](docs/02-connect-existing-app-server.md)
+- [03 — Validation, Load Testing & Troubleshooting Guide](docs/03-troubleshooting-and-validation.md)
+- [Project Roadmap & Progress](ROADMAP.md)
+
 ## Screenshots
 
 ### Prometheus
